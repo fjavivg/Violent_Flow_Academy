@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Violent Flow Academy | Varela × Faraona</title>
+  <meta name="description" content="Violent Flow Academy — Artes marciales y entrenamiento. Varela × Faraona." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#inicio">
+        <img src="assets/logo.png" alt="Violent Flow Academy" class="brand__logo" />
+        <div class="brand__text">
+          <span class="brand__name">Violent Flow Academy</span>
+          <span class="brand__tag">Varela × Faraona</span>
+        </div>
+      </a>
+
+      <nav class="nav__links" aria-label="Navegación">
+        <a href="#sobre">Sobre</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#clases">Clases</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto" class="btn btn--small">Contacto</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile" id="mobile" hidden>
+      <a href="#sobre">Sobre</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#clases">Clases</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="inicio" class="hero hero--bg" aria-label="Portada">
+    <div class="container hero__grid">
+      <section class="hero__left">
+        <p class="pill">Artes marciales · Disciplina · Comunidad</p>
+
+        <h1>
+          Entrena duro.<br />
+          <span class="muted">Fluye fuerte.</span>
+        </h1>
+
+        <p class="lead">
+          Técnica, condición física y mentalidad. Una academia creada por
+          <strong>Varela</strong> y <strong>Faraona</strong>.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="#contacto">Pedir información</a>
+          <a class="btn btn--ghost" href="#clases">Ver clases</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat__num">+100%</span>
+            <span class="stat__label">Actitud</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">0%</span>
+            <span class="stat__label">Excusas</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">1</span>
+            <span class="stat__label">Equipo</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="hero__right">
+        <div class="card">
+          <div class="card__top">
+            <img src="assets/logo.png" alt="" class="card__logo" />
+            <div>
+              <h2 class="card__title">Primera visita</h2>
+              <p class="card__sub">Ven a conocernos y prueba el ambiente.</p>
+            </div>
+          </div>
+
+          <ul class="checklist">
+            <li>Entrenamiento adaptado a tu nivel</li>
+            <li>Ambiente de respeto y disciplina</li>
+            <li>Objetivos claros: técnica + condición</li>
+          </ul>
+
+          <a class="btn btn--full" href="#contacto">Reservar</a>
+
+          <p class="tiny muted">
+            * Textos demo. Luego ponemos dirección, WhatsApp y redes reales.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2>Sobre la Academy</h2>
+      <p class="section__lead">
+        Entrenamiento realista y progresivo. Para principiantes y avanzados.
+        Aquí se viene a mejorar con constancia.
+      </p>
+
+      <div class="grid grid--3">
+        <article class="box">
+          <h3>Disciplina</h3>
+          <p>Hábitos, constancia y estructura. El progreso se entrena.</p>
+        </article>
+        <article class="box">
+          <h3>Técnica</h3>
+          <p>Fundamentos sólidos: postura, control, timing y eficiencia.</p>
+        </article>
+        <article class="box">
+          <h3>Comunidad</h3>
+          <p>Respeto, compañerismo y un equipo que empuja hacia arriba.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section id="equipo" class="section section--alt">
+    <div class="container">
+      <h2>Equipo</h2>
+      <p class="section__lead">Entrena con profesionales. Técnica, experiencia y mentalidad.</p>
+
+      <div class="grid grid--3">
+        <article class="team">
+          <div class="team__img">
+            <img src="assets/team/Varela.png" alt="Raúl Varela" loading="lazy">
+          </div>
+          <h3>Raúl Varela</h3>
+          <p class="muted">Boxeo · K1 · Muay Thai</p>
+        </article>
+
+        <article class="team">
+          <div class="team__img">
+            <img src="assets/team/Faraona.png" alt="Marina “La Faraona”" loading="lazy">
+          </div>
+          <h3>Marina “La Faraona”</h3>
+          <p class="muted">MMA · Grappling · Wrestling</p>
+        </article>
+
+        <article class="team">
+          <div class="team__img">
+            <img src="assets/team/Paddy.png" alt="Paddy “The Problem”" loading="lazy">
+          </div>
+          <h3>Paddy “The Problem”</h3>
+          <p class="muted">MMA · Grappling · Wrestling</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASES -->
+  <section id="clases" class="section">
+    <div class="container">
+      <h2>Clases</h2>
+      <p class="section__lead">Ajustable según lo que ofrezcan (MMA, Muay Thai, BJJ, etc.).</p>
+
+      <div class="grid grid--2">
+        <article class="class">
+          <h3>Striking</h3>
+          <p>Golpeo, combinaciones, movilidad, defensa y acondicionamiento.</p>
+          <span class="badge">Todos los niveles</span>
+        </article>
+
+        <article class="class">
+          <h3>Grappling</h3>
+          <p>Derribos, control, transiciones y trabajo en suelo.</p>
+          <span class="badge">Técnica + práctica</span>
+        </article>
+
+        <article class="class">
+          <h3>Conditioning</h3>
+          <p>Fuerza, cardio, core y resistencia para rendir mejor.</p>
+          <span class="badge">Rendimiento</span>
+        </article>
+
+        <article class="class">
+          <h3>Personal</h3>
+          <p>Plan 1:1 con objetivos claros (rendimiento, peso, técnica).</p>
+          <span class="badge">Entreno privado</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS -->
+  <section id="horarios" class="section section--alt">
+    <div class="container">
+      <h2>Horarios</h2>
+      <p class="section__lead">Tabla ejemplo. Cambiable por horarios reales.</p>
+
+      <div class="tableWrap" role="region" aria-label="Tabla de horarios" tabindex="0">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Día</th>
+              <th>18:00</th>
+              <th>19:00</th>
+              <th>20:00</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lunes</td>
+              <td>Striking</td>
+              <td>Grappling</td>
+              <td>Conditioning</td>
+            </tr>
+            <tr>
+              <td>Miércoles</td>
+              <td>Striking</td>
+              <td>Grappling</td>
+              <td>Conditioning</td>
+            </tr>
+            <tr>
+              <td>Viernes</td>
+              <td>Open Mat</td>
+              <td>Grappling</td>
+              <td>Sparring técnico</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="note">Luego podemos añadir Google Maps + reservas por WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p class="section__lead">Pon aquí los datos reales cuando los tengas.</p>
+
+      <div class="grid grid--2">
+        <div class="box">
+          <h3>Escríbenos</h3>
+          <p class="muted">WhatsApp / Instagram / Email</p>
+
+          <div class="stack">
+            <a class="btn btn--full" href="#" onclick="return false;">WhatsApp (pendiente)</a>
+            <a class="btn btn--ghost btn--full" href="#" onclick="return false;">Instagram (pendiente)</a>
+          </div>
+
+          <div class="contactLines">
+            <p><strong>Ubicación:</strong> (Dirección pendiente)</p>
+            <p><strong>Email:</strong> (email@pendiente.com)</p>
+          </div>
+        </div>
+
+        <form class="box form" onsubmit="return false;">
+          <h3>Formulario (demo)</h3>
+
+          <label>Nombre
+            <input type="text" placeholder="Tu nombre" />
+          </label>
+
+          <label>Teléfono / Email
+            <input type="text" placeholder="Contacto" />
+          </label>
+
+          <label>Mensaje
+            <textarea rows="4" placeholder="Quiero información sobre..."></textarea>
+          </label>
+
+          <button class="btn btn--full" type="submit">Enviar (demo)</button>
+          <p class="tiny muted">* En esta versión no envía. Luego lo conectamos.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <img src="assets/logo.png" alt="" class="footer__logo" />
+        <div>
+          <strong>Violent Flow Academy</strong>
+          <div class="muted tiny">Varela × Faraona</div>
+        </div>
+      </div>
+      <div class="tiny muted">© <span id="year"></span></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
